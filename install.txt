@@ -1,0 +1,14 @@
+a dev tool to find hash and prop name for props in your server this supports vanilla props and also addon props custom 
+you have to run the .bat make sure you to add your path to your maps in your server resource files once the program creates the index_model.json make sure you move that file 
+to the data folder thats where all the props get stored so the script can read it 
+
+we added ace permissions also so make sure you add it to your server.cfg
+
+-- add this to your cfg make sure you add your license or comment the license one and leave the admin one so any admin can access the command
+# Allow admins to use prop inspector
+add_ace group.admin propinspector.use allow
+
+# Put yourself (or staff) into admin group (replace with your license)
+add_principal identifier.license:YOUR_LICENSE_HERE group.admin
+
+commands are /propdebug to toggle it and use the same command to turn it off
